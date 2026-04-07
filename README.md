@@ -1,0 +1,2 @@
+# serverdosamigo
+neymarnacopa2026
